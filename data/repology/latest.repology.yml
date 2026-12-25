@@ -61,3 +61,39 @@
     - MIT
   categories:
     - sysutils
+- repo: vaur
+  srcname: caps-log
+  binname: caps-log
+  visiblename: caps-log
+  version: 1.2.1
+  origversion: 1.2.1-4
+  status: newest
+  summary: A small, terminal-based journaling tool
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: caps-log-bin
+  binname: caps-log-bin
+  visiblename: caps-log-bin
+  version: 1.2.1
+  origversion: 1.2.1-2
+  status: newest
+  summary: A small, terminal-based journaling tool
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: caps-log-git
+  binname: caps-log-git
+  visiblename: caps-log-git
+  version: 1.0.1.r2.ga6ae873
+  origversion: 1.0.1.r2.ga6ae873-3
+  status: rolling
+  summary: A small, terminal-based journaling tool
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
