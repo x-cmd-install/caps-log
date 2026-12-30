@@ -47,12 +47,12 @@ Total: **8,138** lines of code across **110** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 0 | 3 | 1 | 0 | 0 | 3 |
-| 360d | 2026-01-02 | 0 | 8 | 1 | 0 | 3 | 8 |
-| last720d | 2025-01-07 | 0 | 21 | 1 | 2 | 7 | 22 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 3 | 1 | 0 | 0 | 3 |
+| 360d | 2026-01-04 | 0 | 8 | 1 | 0 | 3 | 8 |
+| last720d | 2025-01-09 | 0 | 21 | 1 | 2 | 7 | 22 |
 
 ## Release assets
 
@@ -60,6 +60,10 @@ Total: **8,138** lines of code across **110** files in the top 5 languages.
 |-------|-----:|--------|
 | [caps-log-linux.tar.gz](https://github.com/NikolaDucak/caps-log/releases/download/1.2.1/caps-log-linux.tar.gz) | 2.2 MiB | `native/unknown` |
 | [caps-log-macos.tar.gz](https://github.com/NikolaDucak/caps-log/releases/download/1.2.1/caps-log-macos.tar.gz) | 2.2 MiB | `native/darwin/x64` |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/caps-log). **5** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -70,4 +74,4 @@ Install metadata for caps-log lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:09Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:59:24Z._
